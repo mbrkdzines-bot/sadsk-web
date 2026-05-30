@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SADAK Atelier | Luxury Streetwear</title>
+    <meta
+      name="description"
+      content="Futuristic retro luxury streetwear experience with chrome textures, cinematic motion, and cyberpunk edge."
+    />
+    <script>
+      if ("scrollRestoration" in history) {
+        history.scrollRestoration = "manual";
+      }
+
+      try {
+        if (localStorage.getItem("theme") === "light") {
+          document.documentElement.classList.add("light");
+        }
+      } catch (error) {}
+
+      if (window.location.hash) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+      document.documentElement.scrollTop = 0;
+      window.scrollTo(0, 0);
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Play:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" aria-hidden="true">
+      <div class="loader__core">
+        <p class="loader__label">SADAK / SYSTEM BOOT</p>
+        <div class="loader__ring"></div>
+        <div class="loader__bar">
+          <span class="loader__progress"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="noise"></div>
+
+    <div class="announcement-line" aria-label="Announcement">
+      <div class="announcement-line__track">
+        <span>NEW DROP SOON</span>
+        <span>WORLDWIDE SHIPPING</span>
+        <span>MEMBERS ONLY ACCESS</span>
+        <span>CHROME GOODS</span>
+        <span>NEW DROP SOON</span>
+        <span>WORLDWIDE SHIPPING</span>
+        <span>MEMBERS ONLY ACCESS</span>
+        <span>CHROME GOODS</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="menu-bubble glass-panel">
+        <a href="#home" class="logo" aria-label="SADAK Atelier home">
+          <img class="logo__image" src="logo2.png" alt="SADAK Atelier logo" />
+          <span class="logo__mark">S</span>
+        </a>
+
+        <div class="menu-actions">
+          <button class="theme-toggler" type="button" aria-label="Toggle light theme" aria-pressed="false">
+            <svg class="theme-toggler__icon theme-toggler__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 18.2a6.2 6.2 0 1 0 0-12.4 6.2 6.2 0 0 0 0 12.4Zm0 3.2c.6 0 1-.4 1-1v-1.1h-2v1.1c0 .6.4 1 1 1Zm0-16.7h1V3.6c0-.6-.4-1-1-1s-1 .4-1 1v1.1h1Zm8.4 8.3c.6 0 1-.4 1-1s-.4-1-1-1h-1.1v2h1.1ZM4.7 13v-2H3.6c-.6 0-1 .4-1 1s.4 1 1 1h1.1Zm13 5.1.8.8c.4.4 1 .4 1.4 0s.4-1 0-1.4l-.8-.8-1.4 1.4ZM4.1 6.5l.8.8 1.4-1.4-.8-.8c-.4-.4-1-.4-1.4 0s-.4 1 0 1.4Zm15.8 0c.4-.4.4-1 0-1.4s-1-.4-1.4 0l-.8.8 1.4 1.4.8-.8ZM5.5 18.9l.8-.8-1.4-1.4-.8.8c-.4.4-.4 1 0 1.4s1 .4 1.4 0Z" />
+            </svg>
+            <svg class="theme-toggler__icon theme-toggler__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.5 14.5A8.4 8.4 0 0 1 9.5 3.5 8.9 8.9 0 1 0 20.5 14.5Z" />
+            </svg>
+            <span class="sr-only">Toggle theme</span>
+          </button>
+
+          <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="nav-panel" id="site-menu" aria-hidden="true">
+        <div class="nav-panel__surface">
+          <button class="nav-panel__close" type="button" aria-label="Close menu">
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="nav-panel__inner">
+            <a href="#featured">Topwear</a>
+            <a href="#featured">Bottomwear</a>
+            <a href="#lookbook">Eyewear</a>
+            <a href="#lookbook">Headwear</a>
+            <a href="#featured">Accessories</a>
+            <a href="#featured">Store</a>
+            <a href="#contact">Contact Us</a>
+          </div>
+
+          <div class="nav-panel__footer">
+            <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://tiktok.com" target="_blank" rel="noreferrer">TikTok</a>
+            <a href="https://discord.com" target="_blank" rel="noreferrer">Discord</a>
+            <a href="mailto:studio@sadakatelier.com">studio@sadakatelier.com</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <aside class="vinyl-player glass-panel" aria-label="Audio player">
+      <button class="vinyl-player__button" type="button" aria-label="Play or pause soundtrack">
+        <span class="vinyl-player__record">
+          <span class="vinyl-player__record-text">SADAK LOOP</span>
+          <span class="vinyl-player__record-center">
+            <span class="vinyl-player__icon vinyl-player__icon--play"></span>
+            <span class="vinyl-player__icon vinyl-player__icon--pause"></span>
+          </span>
+        </span>
+      </button>
+      <audio id="runway-audio" preload="auto" loop>
+        <source src="Big Poppa (Explicit).mp3.mpeg" type="audio/mpeg" />
+      </audio>
+    </aside>
+
+    <nav class="site-dock" aria-label="Primary dock">
+      <a class="dock-item" href="#home" aria-label="Home" data-label="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 10.8 12 3l9 7.8v9.7a.5.5 0 0 1-.5.5h-5.1v-6.4H8.6V21H3.5a.5.5 0 0 1-.5-.5v-9.7Z" />
+        </svg>
+      </a>
+      <a class="dock-item" href="#about" aria-label="Account" data-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 12.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4Zm-8 8.3c.9-4.4 4-6.6 8-6.6s7.1 2.2 8 6.6a.7.7 0 0 1-.7.8H4.7a.7.7 0 0 1-.7-.8Z" />
+        </svg>
+      </a>
+      <button class="dock-item" type="button" aria-label="Search" data-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M10.8 4a6.8 6.8 0 1 0 4.2 12.1l4 4 1.4-1.4-4-4A6.8 6.8 0 0 0 10.8 4Zm0 2a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6Z" />
+        </svg>
+      </button>
+      <a class="dock-item" href="#featured" aria-label="Store" data-label="Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5.2 9.3h13.6l-.8 11H6l-.8-11Zm1.1-5.6h11.4l2.2 4.1H4.1l2.2-4.1Zm3 7.5c0 1.8 1.2 3.1 2.7 3.1s2.7-1.3 2.7-3.1h-1.8c0 .8-.3 1.3-.9 1.3s-.9-.5-.9-1.3H9.3Z" />
+        </svg>
+      </a>
+      <a class="dock-item" href="#contact" aria-label="Cart" data-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 4h2.4l1.2 10.2a2 2 0 0 0 2 1.8h7.8a2 2 0 0 0 1.9-1.5l1.4-6.7H8.3L8 6H4V4Zm5.8 15.8a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4Zm7.6 0a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4Z" />
+        </svg>
+      </a>
+    </nav>
+
+    <main>
+      <section class="hero section section--fullscreen" id="home">
+        <div class="hero__threads" aria-hidden="true"></div>
+        <div class="hero__statement" aria-label="Drip never basic cult">
+          <span class="shiny-text shiny-text--one">DRIP</span>
+          <a href="#featured">SHOP NOW</a>
+          <span class="shiny-text shiny-text--two">NEVER BASIC</span>
+          <span class="shiny-text shiny-text--three">CULT</span>
+        </div>
+      </section>
+
+      <section class="featured section" id="featured">
+        <div class="model-marquee reveal" aria-label="Featured model lookbook">
+          <div class="model-marquee__viewport">
+            <div class="model-marquee__track">
+              <figure class="model-card"><img src="5.png" alt="SADAK model look 5" /></figure>
+              <figure class="model-card"><img src="6.png" alt="SADAK model look 6" /></figure>
+              <figure class="model-card"><img src="7.png" alt="SADAK model look 7" /></figure>
+              <figure class="model-card"><img src="8.png" alt="SADAK model look 8" /></figure>
+              <figure class="model-card"><img src="9.png" alt="SADAK model look 9" /></figure>
+              <figure class="model-card"><img src="10.png" alt="SADAK model look 10" /></figure>
+              <figure class="model-card"><img src="11.png" alt="SADAK model look 11" /></figure>
+              <figure class="model-card"><img src="12.png" alt="SADAK model look 12" /></figure>
+              <figure class="model-card"><img src="13.png" alt="SADAK model look 13" /></figure>
+              <figure class="model-card"><img src="14.png" alt="SADAK model look 14" /></figure>
+              <figure class="model-card"><img src="15.png" alt="SADAK model look 15" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="5.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="6.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="7.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="8.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="9.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="10.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="11.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="12.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="13.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="14.png" alt="" /></figure>
+              <figure class="model-card" aria-hidden="true"><img src="15.png" alt="" /></figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="tshirt-showcase reveal" aria-label="T-shirt collection">
+          <div class="section-heading">
+            <p class="eyebrow">T-Shirts</p>
+            <h2>Core graphic rotation</h2>
+          </div>
+
+          <div class="tshirt-grid">
+            <article class="tshirt-card">
+              <img src="tshirt1.jpeg" alt="SADAK T-shirt 1" />
+              <h3>T-Shirt 01</h3>
+            </article>
+            <article class="tshirt-card">
+              <img src="tshirt2.jpeg" alt="SADAK T-shirt 2" />
+              <h3>T-Shirt 02</h3>
+            </article>
+            <article class="tshirt-card">
+              <img src="tshirt3.jpeg" alt="SADAK T-shirt 3" />
+              <h3>T-Shirt 03</h3>
+            </article>
+            <article class="tshirt-card">
+              <img src="tshirt4.jpeg" alt="SADAK T-shirt 4" />
+              <h3>T-Shirt 04</h3>
+            </article>
+            <article class="tshirt-card">
+              <img src="tshirt5.jpeg" alt="SADAK T-shirt 5" />
+              <h3>T-Shirt 05</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="lookbook section" id="lookbook">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Lookbook Gallery</p>
+          <h2>Night city frames</h2>
+          <p>Editorial stills, alley reflections, and couture silhouettes in motion.</p>
+        </div>
+
+        <div class="lookbook-grid">
+          <article class="lookbook-tile reveal" tabindex="0">
+            <img class="lookbook-tile__face lookbook-tile__face--front" src="shirt1.jpeg" alt="Shirt 1 front" />
+            <img class="lookbook-tile__face lookbook-tile__face--back" src="shirt1.1.jpeg" alt="Shirt 1 back" />
+          </article>
+          <article class="lookbook-tile reveal" tabindex="0">
+            <img class="lookbook-tile__face lookbook-tile__face--front" src="shirt2.jpeg" alt="Shirt 2 front" />
+            <img class="lookbook-tile__face lookbook-tile__face--back" src="shirt2.2.jpeg" alt="Shirt 2 back" />
+          </article>
+          <article class="lookbook-tile reveal" tabindex="0">
+            <img class="lookbook-tile__face lookbook-tile__face--front" src="shirt3.jpeg" alt="Shirt 3 front" />
+            <img class="lookbook-tile__face lookbook-tile__face--back" src="shirt3.3.jpeg" alt="Shirt 3 back" />
+          </article>
+          <article class="lookbook-tile reveal" tabindex="0">
+            <img class="lookbook-tile__face lookbook-tile__face--front" src="shirt4.jpeg" alt="Shirt 4 front" />
+            <img class="lookbook-tile__face lookbook-tile__face--back" src="shirt4.4.jpeg" alt="Shirt 4 back" />
+          </article>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="about__grid">
+          <div class="about__content reveal">
+            <p class="eyebrow">About The Brand</p>
+            <div
+              class="text-reveal-heading"
+              data-text-reveal-card
+              style="--reveal-width: 0%; --reveal-left: 0%; --reveal-rotate: -5deg;"
+              aria-label="Built for the underground, finished like a private atelier."
+            >
+              <h2 class="text-reveal-heading__text text-reveal-heading__text--base">
+                Built for the underground, finished like a private atelier.
+              </h2>
+              <div class="text-reveal-heading__reveal" aria-hidden="true">
+                <h2 class="text-reveal-heading__text text-reveal-heading__text--revealed">
+                  Runway polish, street-born silhouettes.
+                </h2>
+              </div>
+              <span class="text-reveal-heading__scanner" aria-hidden="true"></span>
+            </div>
+            <p>
+              SADAK Atelier is a conceptual streetwear label exploring luxury utility, cyberpunk
+              romance, and retro-futurist tailoring. Every capsule is shaped around tension:
+              polished against raw, oversized against precise, silence against impact.
+            </p>
+          </div>
+
+          <div class="about__panels reveal">
+            <div class="glass-panel about-panel">
+              <h3>Design code</h3>
+              <p>Dark chrome palettes, metallic hardware, asymmetry, and cinematic proportions.</p>
+            </div>
+            <div class="glass-panel about-panel">
+              <h3>Craft</h3>
+              <p>Luxury fabrication, elevated construction, and graphic restraint with sharp accents.</p>
+            </div>
+            <div class="glass-panel about-panel">
+              <h3>Energy</h3>
+              <p>Runway-level presence pulled into the language of the street.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section section--fullscreen" id="contact">
+        <div class="contact__wrap glass-panel reveal">
+          <div class="contact__content">
+            <p class="eyebrow">Contact / Social</p>
+            <h2>Connect with the next drop.</h2>
+            <p>
+              Reach the studio, join the release list, or follow the signal across your preferred
+              platform.
+            </p>
+          </div>
+
+          <div class="contact__links">
+            <a href="mailto:studio@sadakatelier.com">studio@sadakatelier.com</a>
+            <a href="#">Instagram / @sadakatelier</a>
+            <a href="#">TikTok / @sadakatelier</a>
+            <a href="#">Discord / SADAK circle</a>
+          </div>
+
+          <form class="contact__form">
+            <label>
+              <span>Email for access</span>
+              <input type="email" placeholder="Enter your email" />
+            </label>
+            <button class="button button--primary" type="submit">Request Invite</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> SADAK Atelier. Luxury streetwear for the after-hours.</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
